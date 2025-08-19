@@ -1,0 +1,22 @@
+{
+  "name": "Bottel-Blaster-27",
+  "short_name": "BottelBlaster",
+  "description": "Bottle Shoot is a fun and exciting aiming game where you test your accuracy by shooting bottles with limited shots. Break as many bottles as possible to score high points, but be careful—missing too many can end the game. Easy to play yet challenging, it’s the perfect game to sharpen focus and reflexes!",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#87CEEB",
+  "theme_color": "#8B4513",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
